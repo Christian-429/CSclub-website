@@ -1,6 +1,10 @@
 body{
+    margin: 0;
     background: linear-gradient(#02026e,rgb(2, 2, 178),black);
     background-size: auto 600%;
+}
+#intro{
+    background: #02026e;
 }
 p{
     font-family: 'Courier New', Courier, monospace;
@@ -44,5 +48,21 @@ p{
 .fa-brands.fa-discord:hover{
     transform: scale(1.05)translateY(-3px);
 }
+#projects {
+    background-color: #02026e;
+    color: rgb(161, 161, 161);
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+}
 
+.project-card {
+    background-color: #1a1a8f;
+    border: 2px solid #4a4aff;
+    border-radius: 10px;
+    padding: 15px;
+    width: 300px;
+    transition: all 0.3s ease;
+}
 
